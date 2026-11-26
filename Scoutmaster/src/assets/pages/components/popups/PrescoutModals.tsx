@@ -624,7 +624,7 @@ export function EditQuestionModal({
                 <div
                     className="desktop-warningpopup"
                     id="avoidwarningpopupheight"
-                    style={{ height: useIsAkwardHeight() ? "60vh" : "45vh" }}
+                    style={{ height: useIsAkwardHeight() ? "75vh" : "60vh" }}
                 >
                     <p className="desktop-warningpopup-title">
                         {t("editquestion")}
@@ -854,7 +854,7 @@ export function EditQuestionModal({
                 <div
                     className="phone-warningpopup"
                     id="avoidwarningpopupheight"
-                    style={{ height: useIsAkwardHeight() ? "60vh" : "45vh" }}
+                    style={{ height: useIsAkwardHeight() ? "75vh" : "60vh" }}
                 >
                     <p className="phone-warningpopup-title">
                         {t("editquestion")}
